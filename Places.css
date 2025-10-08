@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom, #fff0f5, #ffe4e1);
+  color: #444;
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+
+.navbar {
+  background-color: #ffb6c1;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #6a1b9a;
+}
+
+.place {
+  background: #ffffff;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.place:hover {
+  transform: scale(1.02);
+}
+
+.place h1,
+.place h2 {
+  color: #d81b60;
+  font-family: 'Fredoka', cursive;
+  margin-bottom: 15px;
+}
+
+.place img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.place p {
+  font-size: 1.05em;
+  padding: 0 10px;
+}
+
+.FooterOne {
+  text-align: center;
+  background: #f8bbd0;
+  color: #4a148c;
+  padding: 20px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  font-family: 'Fredoka', sans-serif;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="Login.css">
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="login-box">
+    <h1>Welcome 🎉</h1>
+
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" id="username" placeholder="Username" required>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-lock"></i>
+      <input type="password" id="password" placeholder="Password" required>
+    </div>
+
+    <button onclick="login()">Login</button>
+
+    <div class="options">
+      <label><input type="checkbox"> Remember me</label>
+    </div>
+
+    <div class="message" id="message"></div>
+  </div>
+
+  <script>
+    function login() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      const msg = document.getElementById("message");
+
+      const demoUser = "nikol";
+      const demoPass = "0909";
+
+      if (user === demoUser && pass === demoPass) {
+        msg.style.color = "lightgreen";
+        msg.textContent = "✅ Login successful!";
+        setTimeout(() => {
+          window.location.href = "Home.html";
+        }, 1000);
+      } else {
+        msg.style.color = "red";
+        msg.textContent = "❌ Invalid username or password.";
+      }
+    }
+  </script>
+</body>
+</html>
